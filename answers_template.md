@@ -20,14 +20,14 @@
 
 | ประเภท | input หรือการกระทำ | ผลที่คาดหวัง | ผลจริง |
 |---|---|---|---|
-| AC1 | ทุกช่องว่าง กด Register | “Required” 4 ช่อง ไม่มี SnackBar |  |
-| AC2 | Name “  Nok  ” ช่องอื่นถูก | SnackBar “Registered: Nok (6612345)” |  |
-| AC3 | Student ID “66a2345” | “Digits only” |  |
-| AC3 | Student ID “661234” (6 หลัก) | “Must be 7–10 digits” |  |
-| AC4 | Email “nok@mail” | “Invalid email” |  |
-| AC5 | Year 0 แล้ว 9 | “Must be 1–8” ทั้งสองค่า |  |
-| AC5 | Year 1 แล้ว 8 | ผ่าน ไม่มี error |  |
-| AC6 | กรอกถูกทุกช่อง กด Register | SnackBar ช่องว่างหมด “Registered: 1” |  |
+| AC1 | ทุกช่องว่าง กด Register | “Required” 4 ช่อง ไม่มี SnackBar | ตัวนับยังเป็น Registered: 0|
+| AC2 | Name “  Nok  ” ช่องอื่นถูก | SnackBar “Registered: Nok (6612345)” | แสดง "Registered: Nok (6612345)"|
+| AC3 | Student ID “66a2345” | “Digits only” | ขึ้น "Digits only" |
+| AC3 | Student ID “661234” (6 หลัก) | “Must be 7–10 digits” | ขึ้น "Must be 7–10 digits" |
+| AC4 | Email “nok@mail” | “Invalid email” | ขึ้น "Invalid email" |
+| AC5 | Year 0 แล้ว 9 | “Must be 1–8” ทั้งสองค่า | ขึ้น "Must be 1–8" |
+| AC5 | Year 1 แล้ว 8 | ผ่าน ไม่มี error | ผ่านไม่มี error |
+| AC6 | กรอกถูกทุกช่อง กด Register | SnackBar ช่องว่างหมด “Registered: 1” | Registered: นับเพิ่ม |
 
 ## การใช้ AI
 (ใช้ AI ไหม ตัวไหน ใช้ทำอะไร · ไม่ใช้ เขียนว่า “ไม่ใช้”)
